@@ -11,16 +11,16 @@
     <tr>
       <td rowspan="4">RackNerd</td>
       <td><a href="https://my.racknerd.com/aff.php?aff=21938" target="_blank">首页网址&gt;&gt;</a></td>
-      <td rowspan="4">价格便宜，性价比高</td>
+      <td rowspan="4">价格便宜，性价比高！<br>黑五活动已经结束了，现在是另外的活动！</td>
     </tr>
     <tr>
-      <td><a href="https://my.racknerd.com/aff.php?aff=21938&pid=968" target="_blank">1GB 内存 KVM VPS</a></td>
+      <td><a href="https://my.racknerd.com/aff.php?aff=21938&pid=952" target="_blank">1GB 内存 KVM VPS</a></td>
     </tr>
     <tr>
-      <td><a href="https://my.racknerd.com/aff.php?aff=21938&pid=969" target="_blank">2.5 GB 内存 KVM VPS</a></td>
+      <td><a href="https://my.racknerd.com/aff.php?aff=21938&pid=953" target="_blank">2 GB 内存 KVM VPS</a></td>
     </tr>
     <tr>
-      <td><a href="https://my.racknerd.com/aff.php?aff=21938&pid=970" target="_blank">4GB 内存 KVM VPS</a></td>
+      <td><a href="https://my.racknerd.com/aff.php?aff=21938&pid=954" target="_blank">4GB 内存 KVM VPS</a></td>
     </tr>
     <tr>
       <td>Vultr</td>
